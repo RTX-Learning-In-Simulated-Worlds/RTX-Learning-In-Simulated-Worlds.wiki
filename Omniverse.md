@@ -30,14 +30,14 @@
 
 2. So now you know you need version xxx.xx
 
-3. Run these commands to download that driver version.
+3. Click Download.
 
-`sudo add-apt-repository ppa:graphics-drivers/ppa`
+![image](https://user-images.githubusercontent.com/589439/143163236-644d2ab1-a73d-4dc5-9ae5-659d3161f378.png)
 
-`sudo apt-get update`
+4. Save File.
 
-`sudo apt-get install nvidia-driver-470`
+![image](https://user-images.githubusercontent.com/589439/143163287-25be1694-8328-48a5-87bc-61c8da812c41.png)
 
-![image](https://user-images.githubusercontent.com/589439/143161548-c59ba27d-373f-4c7b-bdbc-ed183dfdce8a.png)
+5. Run the Driver.
 
-
+![image](https://user-images.githubusercontent.com/589439/143163323-bb1b1ea4-a228-4b7f-96c9-940c8ce1fecc.png)
